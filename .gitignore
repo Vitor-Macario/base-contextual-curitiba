@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# Dados brutos: baixe das fontes (ver README)
+dados/bruto/**
+!dados/bruto/inmet/
+!dados/bruto/trends/
+!dados/bruto/*/.gitkeep

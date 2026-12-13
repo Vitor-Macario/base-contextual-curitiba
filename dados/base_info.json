@@ -1,0 +1,31 @@
+{
+  "versao_pipeline": "0.2.0",
+  "contexto_diario": {
+    "linhas": 2192,
+    "colunas": 38,
+    "inicio": "2020-01-01",
+    "fim": "2025-12-31"
+  },
+  "inmet_horario": {
+    "linhas": 52608,
+    "nulos_pct": {
+      "precipitacao_mm": 3.2,
+      "irradiacao_kj_m2": 44.0,
+      "temp_c": 3.5,
+      "temp_max_hora_c": 3.5,
+      "temp_min_hora_c": 3.5,
+      "umidade_pct": 30.3,
+      "vento_m_s": 3.3
+    }
+  },
+  "indicadores_diarios": {
+    "linhas": 1096,
+    "inicio": "2023-01-01",
+    "fim": "2025-12-31",
+    "categoria": "Todas as categorias",
+    "regiao": "Paraná",
+    "arquivos": "01_08_2023.csv, 02_09_25.csv, 04_11_2.csv, 06_01_23_24.csv, 07_12_25.csv, 09_04_24_25.csv, 11_06_23_24.csv",
+    "ausentes_depressao": 48,
+    "ausentes_ansiedade": 0
+  }
+}
