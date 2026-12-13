@@ -1,0 +1,71 @@
+{
+  "periodo": [
+    "2023-01-01",
+    "2025-12-31"
+  ],
+  "dias": 1096,
+  "dias_com_chuva_definida": 1018,
+  "pct_dias_chuvosos": 30.2,
+  "chuvoso_x_seco": [
+    {
+      "termo": "trends_ansiedade",
+      "dias_chuvosos": 307,
+      "dias_secos": 711,
+      "mediana_chuvoso": 61.7,
+      "mediana_seco": 62.9,
+      "mann_whitney_p": 0.3811
+    },
+    {
+      "termo": "trends_depressao",
+      "dias_chuvosos": 295,
+      "dias_secos": 684,
+      "mediana_chuvoso": 21.8,
+      "mediana_seco": 22.5,
+      "mann_whitney_p": 0.0959
+    }
+  ],
+  "dia_da_semana": [
+    {
+      "termo": "trends_ansiedade",
+      "mediana_por_dia": {
+        "segunda": 66.7,
+        "terça": 63.0,
+        "quarta": 63.1,
+        "quinta": 62.5,
+        "sexta": 59.7,
+        "sábado": 58.5,
+        "domingo": 57.1
+      },
+      "pct_vs_segunda": {
+        "terça": -5.5,
+        "quarta": -5.3,
+        "quinta": -6.3,
+        "sexta": -10.4,
+        "sábado": -12.3,
+        "domingo": -14.4
+      },
+      "kruskal_wallis_p": 7.9e-12
+    },
+    {
+      "termo": "trends_depressao",
+      "mediana_por_dia": {
+        "segunda": 23.2,
+        "terça": 23.0,
+        "quarta": 22.5,
+        "quinta": 21.9,
+        "sexta": 21.4,
+        "sábado": 21.0,
+        "domingo": 21.6
+      },
+      "pct_vs_segunda": {
+        "terça": -1.1,
+        "quarta": -3.2,
+        "quinta": -5.6,
+        "sexta": -7.8,
+        "sábado": -9.7,
+        "domingo": -6.9
+      },
+      "kruskal_wallis_p": 0.0038
+    }
+  ]
+}

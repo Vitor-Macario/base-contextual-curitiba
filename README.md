@@ -18,9 +18,10 @@ contexto/inmet.py           leitura dos arquivos do INMET e agregação pelo dia
 indicadores/trends.py       leitura dos CSVs do Google Trends e junção das janelas
 scripts/gerar_calendario.py tabela de calendário 2015–2026, resumo anual e figura
 scripts/gerar_base.py       camadas tratada e analítica e relatório de qualidade
+scripts/descritiva_chuva_buscas.py  comparação descritiva chuva x buscas e figura
 tests/                      30 casos de teste automatizados (pytest)
 dados/                      base gerada (ver abaixo)
-figuras/                    figura da duração do dia em 2025
+figuras/                    duração do dia em 2025; buscas e chuva diária (2023–2025)
 ```
 
 ## Dados
@@ -39,8 +40,11 @@ A base segue três camadas:
     com os índices de busca de "ansiedade" e "depressão" no Paraná.
 
 Também em `dados/`: a tabela de calendário 2015–2026 (`calendario_curitiba_2015_2026`),
-o resumo anual do calendário (`resumo_anual.csv`) e o relatório de qualidade
-(`qualidade_inmet.csv`, `qualidade_trends.csv`, `base_info.json`).
+o resumo anual do calendário (`resumo_anual.csv`), o relatório de qualidade
+(`qualidade_inmet.csv`, `qualidade_trends.csv`, `base_info.json`) e o resultado da
+comparação descritiva entre chuva e buscas (`descritiva_chuva_buscas.json`: medianas,
+Mann-Whitney entre dias chuvosos e secos e Kruskal-Wallis entre os dias da semana; os
+testes supõem dias independentes e não controlam fatores de confusão).
 
 ### Principais colunas de `contexto_diario`
 
@@ -67,6 +71,7 @@ pip install -r requirements.txt
 python -m pytest -q                              # 30 casos de teste
 python scripts/gerar_calendario.py dados figuras # calendário 2015–2026 (não precisa de download)
 python scripts/gerar_base.py                     # precisa dos dados brutos (abaixo)
+python scripts/descritiva_chuva_buscas.py        # usa a camada analítica já publicada
 ```
 
 ### Dados brutos
